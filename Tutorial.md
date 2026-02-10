@@ -52,6 +52,11 @@ mkdir -p ~/android-kernel
 cd ~/android-kernel
 ```
 
+### Kernel version vs Android version
+> **Please note: Kernel version and Android version aren't necessarily the same!**
+>
+> If you find that your kernel version is android12-5.10.101, but your Android system version is Android 13 or other, don't be surprised, because the version number of the Android system isn't necessarily the same as the version number of the Linux kernel. The version number of the Linux kernel is generally correspondent to the version of the Android system that comes with the device when it is shipped. If the Android system is upgraded later, the kernel version will generally not change. So, before flashing anything, always refer to the kernel version!
+
 Define some environment variables to make commands easier to copy-paste. Adjust these versions based on your target device (e.g., Android 14, Kernel 6.1).
 
 ```bash
