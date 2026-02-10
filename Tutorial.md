@@ -66,21 +66,21 @@ export RELEASE_DATE="2024-09"
 Refer to the individual charts below to select the exact `ANDROID_VERSION`, `KERNEL_VERSION`, `SUB_LEVEL`, and `RELEASE_DATE` for your specific device.
 
 *   **Android 12**
-    *   [Kernel 5.10 Configs](Kernel_Configs#android-12)
+    *   [Kernel 5.10 Configs](Android12_Kernel5.10)
 
 *   **Android 13**
-    *   [Kernel 5.10 Configs](Kernel_Configs#android-13)
-    *   [Kernel 5.15 Configs](Kernel_Configs#android-13)
+    *   [Kernel 5.10 Configs](Android13_Kernel5.10)
+    *   [Kernel 5.15 Configs](Android13_Kernel5.15)
 
 *   **Android 14**
-    *   [Kernel 5.15 Configs](Kernel_Configs#android-14)
-    *   [Kernel 6.1 Configs](Kernel_Configs#android-14)
+    *   [Kernel 5.15 Configs](Android14_Kernel5.15)
+    *   [Kernel 6.1 Configs](Android14_Kernel6.1)
 
 *   **Android 15**
-    *   [Kernel 6.6 Configs](Kernel_Configs#android-15)
+    *   [Kernel 6.6 Configs](Android15_Kernel6.6)
 
 *   **Android 16**
-    *   [Kernel 6.12 Configs](Kernel_Configs#android-16)
+    *   [Kernel 6.12 Configs](Android16_Kernel6.12)
 ```
 
 ---
