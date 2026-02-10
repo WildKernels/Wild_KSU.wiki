@@ -66,6 +66,7 @@ Define some environment variables to make commands easier to copy-paste. Adjust 
 export ANDROID_VERSION="android14"
 export KERNEL_VERSION="6.1"
 export RELEASE_DATE="2024-09" 
+```
 
 ### Kernel Configuration Charts
 Refer to the individual charts below to select the exact `ANDROID_VERSION`, `KERNEL_VERSION`, `SUB_LEVEL`, and `RELEASE_DATE` for your specific device.
@@ -86,7 +87,6 @@ Refer to the individual charts below to select the exact `ANDROID_VERSION`, `KER
 
 *   **Android 16**
     *   [Kernel 6.12 Configs](Android16_Kernel6.12)
-```
 
 ---
 
