@@ -67,21 +67,21 @@ export OS_PATCH_LEVEL="2024-04"
 Refer to the individual charts below to select the exact `ANDROID_VERSION`, `KERNEL_VERSION`, `SUB_LEVEL`, and `OS_PATCH_LEVEL` for your specific device.
 
 *   **Android 12**
-    *   [Kernel 5.10 Configs](A12-5.10.md)
+    *   [Kernel 5.10 Configs](A12-5.10)
 
 *   **Android 13**
-    *   [Kernel 5.10 Configs](A13-5.10.md)
-    *   [Kernel 5.15 Configs](A13-5.15.md)
+    *   [Kernel 5.10 Configs](A13-5.10)
+    *   [Kernel 5.15 Configs](A13-5.15)
 
 *   **Android 14**
-    *   [Kernel 5.15 Configs](A14-5.15.md)
-    *   [Kernel 6.1 Configs](A14-6.1.md)
+    *   [Kernel 5.15 Configs](A14-5.15)
+    *   [Kernel 6.1 Configs](A14-6.1)
 
 *   **Android 15**
-    *   [Kernel 6.6 Configs](A15-6.6.md)
+    *   [Kernel 6.6 Configs](A15-6.6)
 
 *   **Android 16**
-    *   [Kernel 6.12 Configs](A16-6.12.md)
+    *   [Kernel 6.12 Configs](A16-6.12)
 ```
 
 ---
