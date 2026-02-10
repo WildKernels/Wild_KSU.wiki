@@ -55,16 +55,15 @@ cd ~/android-kernel
 Define some environment variables to make commands easier to copy-paste. Adjust these versions based on your target device (e.g., Android 14, Kernel 6.1).
 
 ```bash
+# Choose your kernel from the chart below.
+
 # Example for Android 14, Kernel 6.1
 export ANDROID_VERSION="android14"
 export KERNEL_VERSION="6.1"
-
-# Choose your OS_PATCH_LEVEL from the chart below.
-# This must match a valid tag in the kernel source.
-export OS_PATCH_LEVEL="2024-04" 
+export RELEASE_DATE="2024-09" 
 
 ### Kernel Configuration Charts
-Refer to the individual charts below to select the exact `ANDROID_VERSION`, `KERNEL_VERSION`, `SUB_LEVEL`, and `OS_PATCH_LEVEL` for your specific device.
+Refer to the individual charts below to select the exact `ANDROID_VERSION`, `KERNEL_VERSION`, `SUB_LEVEL`, and `RELEASE_DATE` for your specific device.
 
 *   **Android 12**
     *   [Kernel 5.10 Configs](Kernel_Configs#android-12)
@@ -95,7 +94,7 @@ This command tells `repo` which manifest to use. We use the "common" kernel mani
 
 ```bash
 # Format the branch name
-export REPO_BRANCH="common-${ANDROID_VERSION}-${KERNEL_VERSION}-${OS_PATCH_LEVEL}"
+export REPO_BRANCH="common-${ANDROID_VERSION}-${KERNEL_VERSION}-${RELEASE_DATE}"
 
 # Initialize repo
 repo init -u https://android.googlesource.com/kernel/manifest -b "${REPO_BRANCH}" --depth=1

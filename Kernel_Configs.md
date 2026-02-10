@@ -16,7 +16,7 @@ This page lists the supported kernel configurations for various Android versions
 <a id="android-12"></a>
 ### Android 12 - Kernel 5.10
 
-| Android Version | Kernel Version | Sub Level | OS Patch Level (Date) |
+| Android Version | Kernel Version | Sub Level | Release Date |
 | :--- | :--- | :--- | :--- |
 | **Android 12** | 5.10 | 43 | 2021-08 |
 | **Android 12** | 5.10 | 43 | 2021-09 |
@@ -60,7 +60,7 @@ This page lists the supported kernel configurations for various Android versions
 <a id="android-13"></a>
 ### Android 13 - Kernel 5.10
 
-| Android Version | Kernel Version | Sub Level | OS Patch Level (Date) |
+| Android Version | Kernel Version | Sub Level | Release Date |
 | :--- | :--- | :--- | :--- |
 | **Android 13** | 5.10 | 107 | 2022-04 |
 | **Android 13** | 5.10 | 107 | 2022-05 |
@@ -102,7 +102,7 @@ This page lists the supported kernel configurations for various Android versions
 
 ### Android 13 - Kernel 5.15
 
-| Android Version | Kernel Version | Sub Level | OS Patch Level (Date) |
+| Android Version | Kernel Version | Sub Level | Release Date |
 | :--- | :--- | :--- | :--- |
 | **Android 13** | 5.15 | 41 | 2022-06 |
 | **Android 13** | 5.15 | 41 | 2022-07 |
@@ -145,7 +145,7 @@ This page lists the supported kernel configurations for various Android versions
 <a id="android-14"></a>
 ### Android 14 - Kernel 5.15
 
-| Android Version | Kernel Version | Sub Level | OS Patch Level (Date) |
+| Android Version | Kernel Version | Sub Level | Release Date |
 | :--- | :--- | :--- | :--- |
 | **Android 14** | 5.15 | 110 | 2023-06 |
 | **Android 14** | 5.15 | 110 | 2023-08 |
@@ -170,7 +170,7 @@ This page lists the supported kernel configurations for various Android versions
 
 ### Android 14 - Kernel 6.1
 
-| Android Version | Kernel Version | Sub Level | OS Patch Level (Date) |
+| Android Version | Kernel Version | Sub Level | Release Date |
 | :--- | :--- | :--- | :--- |
 | **Android 14** | 6.1 | 25 | 2023-06 |
 | **Android 14** | 6.1 | 25 | 2023-07 |
@@ -207,7 +207,7 @@ This page lists the supported kernel configurations for various Android versions
 <a id="android-15"></a>
 ### Android 15 - Kernel 6.6
 
-| Android Version | Kernel Version | Sub Level | OS Patch Level (Date) |
+| Android Version | Kernel Version | Sub Level | Release Date |
 | :--- | :--- | :--- | :--- |
 | **Android 15** | 6.6 | 30 | 2024-07 |
 | **Android 15** | 6.6 | 30 | 2024-08 |
@@ -232,7 +232,7 @@ This page lists the supported kernel configurations for various Android versions
 <a id="android-16"></a>
 ### Android 16 - Kernel 6.12
 
-| Android Version | Kernel Version | Sub Level | OS Patch Level (Date) |
+| Android Version | Kernel Version | Sub Level | Release Date |
 | :--- | :--- | :--- | :--- |
 | **Android 16** | 6.12 | 23 | 2025-05-exp |
 | **Android 16** | 6.12 | 30 | 2025-07 |
